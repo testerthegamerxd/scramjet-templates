@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.server.tsbuildinfo",
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "skipLibCheck": true,
+    "strict": true,
+    "rootDir": ".",
+    "outDir": "dist-server",
+    "noEmit": false,
+    "declaration": false,
+    "esModuleInterop": true,
+    "types": ["node"]
+  },
+  "include": ["server"]
+}

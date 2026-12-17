@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-server/
+data/
+public/controller/
+public/scramjet/
+public/assets/epoxy.wasm
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
